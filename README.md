@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**ManhTien9806/Manhtien9806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a new Data Analyst about turning data into insights.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Pandas
+- NumPy
+- SQL
+- Power BI
+- Excel
+- Tableau
+- Machine Learning
+
+## Projects
+
+
+## Contact
+
+Email:
