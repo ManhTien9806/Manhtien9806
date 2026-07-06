@@ -12,7 +12,7 @@ I'm a new Data Analyst about turning data into insights.
 - Excel
 - Tableau
 - Machine Learning
-
+- Streamlit
 ## Projects
 
 
